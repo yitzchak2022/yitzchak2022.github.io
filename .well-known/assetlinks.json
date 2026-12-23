@@ -1,1 +1,38 @@
-[{"relation":["delegate_permission/common.handle_all_urls"],"target":{"namespace":"android_app","package_name":"il.finance.app","sha256_cert_fingerprints":["FC:53:2C:0A:C2:D2:09:AB:9F:19:30:32:A2:80:B9:13:C0:FB:32:9A:83:85:D2:92:E4:89:A4:4A:9A:86:71:B4"]}},{"relation":["delegate_permission/common.handle_all_urls"],"target":{"namespace":"android_app","package_name":"il.kids.journal","sha256_cert_fingerprints":["FC:53:2C:0A:C2:D2:09:AB:9F:19:30:32:A2:80:B9:13:C0:FB:32:9A:83:85:D2:92:E4:89:A4:4A:9A:86:71:B4"]}}]
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "il.finance.app",
+      "sha256_cert_fingerprints": [
+        "FC:53:2C:0A:C2:D2:09:AB:9F:19:30:32:A2:80:B9:13:C0:FB:32:9A:83:85:D2:92:E4:89:A4:4A:9A:86:71:B4"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "il.kids.journal",
+      "sha256_cert_fingerprints": [
+        "FC:53:2C:0A:C2:D2:09:AB:9F:19:30:32:A2:80:B9:13:C0:FB:32:9A:83:85:D2:92:E4:89:A4:4A:9A:86:71:B4"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "il.salary.app",
+      "sha256_cert_fingerprints": [
+        "FE:36:40:F6:65:D3:CD:DA:BE:A5:01:B5:FC:A6:A2:E2:22:F7:DE:7F:E5:EF:C8:78:C3:A8:45:18:62:5A:13:12"
+      ]
+    }
+  }
+]
